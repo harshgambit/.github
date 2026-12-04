@@ -1,86 +1,160 @@
 
-# METAL
+<div align="center">
 
-### Mother Engineering & Technology Applications LLP
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:030712,35:101B3D,70:263B78,100:542B79&text=HARSHVARDHAN&fontColor=EAF2FF&fontSize=48&fontAlignY=36&desc=DEVELOPER%20%E2%80%A2%20FOUNDER%20%E2%80%A2%20CHESS%20PLAYER&descAlignY=58&descSize=15&animation=twinkling" width="100%"/>
 
-**Technology-Driven Engineering | Industrial Equipment | Product Development**
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=9CC7FF&center=true&vCenter=true&width=700&lines=Building+ideas+into+technology.;Exploring+Web%2C+Cloud%2C+Cybersecurity+%26+AI.;Thinking+in+systems.+Playing+in+64+squares.;Building+Binary+Battalion." />
 
-METAL — Mother Engineering & Technology Applications LLP — is an engineering and manufacturing company focused on the design, development and manufacture of industrial equipment and engineering solutions.
+<p>
+<img src="https://komarev.com/ghpvc/?username=harshgambit&style=for-the-badge&color=354C91&label=PROFILE+VISITORS"/>
+<a href="https://github.com/harshgambit?tab=followers">
+<img src="https://img.shields.io/github/followers/harshgambit?style=for-the-badge&color=354C91&labelColor=030712"/>
+</a>
+</p>
 
-Our work combines engineering design, product development and manufacturing to support industrial applications across multiple sectors.
-
-## What We Do
-
-- Industrial Equipment
-- Steel Plant Equipment
-- Material Handling Equipment
-- Oil Seed Processing Equipment
-- Product Design & Development
-- Engineering Design Services
-- Building Construction & Planning
-
-## Engineering & Product Development
-
-METAL provides engineering support from concept and design through development and manufacturing.
-
-Our engineering capabilities include mechanical product development, engineering design, manufacturing-oriented design, prototyping, testing and project execution.
-
-We focus on practical engineering solutions designed around the technical and operational requirements of each project.
-
-## Our Equipment & Products
-
-Our portfolio includes equipment and machinery for industrial and process applications, including:
-
-- Steel plant equipment
-- Rolling mill-related equipment
-- Material handling equipment
-- Oil seed processing equipment
-- Breaker machines
-- Hammer mills
-- Crackers
-- Dryer & meal coolers
-- Expanders
-- Flackers
-
-## Engineering Experience
-
-METAL's leadership brings extensive industry experience in the design and development of solvent and rolling mill plants, supporting the company's approach to engineering, product development and manufacturing.
-
-## Our GitHub
-
-This organization is the technology and engineering workspace of METAL.
-
-Our GitHub projects are intended to support:
-
-- Engineering calculations and design tools
-- Product development
-- Manufacturing and engineering automation
-- Internal business applications
-- Industry 4.0 initiatives
-- Data and analytics
-- Artificial intelligence and engineering assistance
-- Website and digital systems
-
-Most engineering, customer and proprietary projects are maintained in private repositories.
-
-Selected public projects and information may be published as METAL's technology and software capabilities develop.
-
-## Our Approach
-
-**Engineering • Design • Development • Manufacturing • Innovation**
-
-We aim to combine practical industrial experience with modern engineering and digital technologies to develop reliable solutions for our customers.
-
-## Website
-
-🌐 [metal-india.com](https://metal-india.com/)
+</div>
 
 ---
 
-### METAL
+## 🌌 ABOUT ME
 
-**Mother Engineering & Technology Applications LLP**
+Hey, I'm **Harshvardhan** — a founder-minded developer exploring technology, product development and innovation.
 
-Indore, Madhya Pradesh, India
+- 🚀 Building [Binary Battalion](https://binarybattalion.vercel.app/)
+- 💻 Exploring Web Development, Cloud, Cybersecurity and AI.
+- ♟️ Chess player on Chess.com and Lichess.
+- 🌍 Interested in technology, business and entrepreneurship.
+- 🔭 Always learning and building something new.
 
-**Engineering & Manufacturing | Industrial Equipment | Product Development**
+> Think beyond the horizon. Build one move at a time.
+
+---
+
+## 🪐 MY TECHNOLOGY UNIVERSE
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,python,flutter,git,github,linux,vercel&theme=dark&perline=7"/>
+</p>
+
+---
+
+## 🚀 MY PROJECTS
+
+<div align="center">
+
+<a href="https://github.com/harshgambit/Harshgambit">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=harshgambit&repo=Harshgambit&theme=tokyonight&hide_border=true&bg_color=050816"/>
+</a>
+
+<a href="https://github.com/harshgambit/Metal">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=harshgambit&repo=Metal&theme=tokyonight&hide_border=true&bg_color=050816"/>
+</a>
+
+</div>
+
+---
+
+## 📡 GITHUB ANALYTICS
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=harshgambit&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=9CC7FF&icon_color=9CC7FF"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshgambit&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=9CC7FF"/>
+
+<img src="https://streak-stats.demolab.com?user=harshgambit&theme=tokyonight&hide_border=true&background=050816&ring=9CC7FF&fire=9CC7FF"/>
+
+</div>
+
+---
+
+## 🧊 3D CONTRIBUTION GALAXY
+
+<div align="center">
+
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%"/>
+
+</div>
+
+---
+
+# ♟️ CHESS COMMAND CENTER
+
+<div align="center">
+
+### ♔ CHESS.COM
+
+<a href="https://www.chess.com/member/Colharshvardhan">
+
+<img src="https://img.shields.io/badge/CHESS.COM-Colharshvardhan-81B64C?style=for-the-badge&logo=chessdotcom&logoColor=white"/>
+
+</a>
+
+<a href="https://www.chess.com/member/Colharshvardhan">
+<img src="https://www.chess.com/emboard?id=Colharshvardhan" width="300" alt="Chess.com profile"/>
+</a>
+
+### ♞ LICHESS
+
+<a href="https://lichess.org/@/Ltharsh">
+
+<img src="https://img.shields.io/badge/LICHESS-Ltharsh-9FCB75?style=for-the-badge&logo=lichess&logoColor=white"/>
+
+</a>
+
+<a href="https://lichess.org/@/Ltharsh">
+<img src="https://lichess.org/@/Ltharsh.png" width="300" alt="Lichess profile"/>
+</a>
+
+</div>
+
+### ♟️ LIVE CHESS RATINGS
+
+<div align="center">
+
+| Time Control | Chess.com | Lichess |
+|:---|:---:|:---:|
+| Bullet | Live API | Live API |
+| Blitz | Live API | Live API |
+| Rapid | Live API | Live API |
+| Classical | Live API | Live API |
+
+</div>
+
+*Chess ratings require the automated statistics workflow below. These labels are not actual rating values.*
+
+---
+
+## 🌍 CONNECT WITH ME
+
+<div align="center">
+
+<a href="https://github.com/harshgambit">
+<img src="https://img.shields.io/badge/GitHub-050816?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://binarybattalion.vercel.app/">
+<img src="https://img.shields.io/badge/Binary_Battalion-243B78?style=for-the-badge&logo=vercel"/>
+</a>
+
+<a href="https://www.chess.com/member/Colharshvardhan">
+<img src="https://img.shields.io/badge/Chess.com-81B64C?style=for-the-badge&logo=chessdotcom"/>
+</a>
+
+<a href="https://lichess.org/@/Ltharsh">
+<img src="https://img.shields.io/badge/Lichess-9FCB75?style=for-the-badge&logo=lichess"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 🌌 THANKS FOR VISITING MY UNIVERSE
+
+*Stay curious. Make your move. Keep building.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=125&color=0:542B79,45:263B78,100:030712&animation=twinkling" width="100%"/>
+
+</div>
